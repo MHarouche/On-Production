@@ -1,5 +1,3 @@
-# Re-automations
-
 Personal portfolio of automation projects and tools (Google Apps Script/Javascript/HTML/SQL), built for a property-management company.
 
 (Code has been sanitized: company names, people, properties, IDs and internal systems are replaced with generic placeholders.)
@@ -8,4 +6,4 @@ Personal portfolio of automation projects and tools (Google Apps Script/Javascri
 
 Mariana Harouche
 
-you@example.com / Mariana Harouche / Automations Specialist
+Automations Specialist / RevOps Specialist
